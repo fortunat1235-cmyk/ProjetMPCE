@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>MPCE | Rapport institutionnel</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <!-- Font Awesome pour icônes (optionnel mais moderne) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+
+                <i class="fas fa-chart-line"></i>
+
+                <h1>MPCE</h1>
+            </div>
+            <p class="sous-titre">Ministère de la Planification et de la Coopération Externe</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container nav-container">
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#objectifs">Objectifs</a></li>
+                <li><a href="#statistiques">Données</a></li>
+                <li><a href="#graphiques">Graphiques</a></li>
+                <li><a href="#recommandations">Recommandations</a></li>
+                <li><a href="#conclusion">Conclusion</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <!-- SECTION INTRODUCTION -->
+            <section id="introduction" class="card">
+                <h2><i class="fas fa-book-open"></i> Introduction</h2>
+                <p>Dans le cadre de la modernisation de l’administration publique, le Ministère de la Planification et de la Coopération Externe (MPCE) présente son rapport annuel sur l’état de la planification nationale et des projets de coopération. Ce document synthétise les avancées, les défis et les perspectives pour l’année écoulée, en mettant l’accent sur la transformation numérique et l’efficacité des politiques publiques.</p>
+                <p>Le rapport s’articule autour de six axes stratégiques : gouvernance, infrastructures, éducation, santé, environnement et coopération internationale. Les données présentées proviennent des agences nationales et des partenaires techniques.</p>
+            </section>
+
+            <!-- SECTION OBJECTIFS -->
+            <section id="objectifs" class="card">
+                <h2><i class="fas fa-bullseye"></i> Objectifs stratégiques</h2>
+                <div class="grid-3">
+                    <div class="objectif-item">
+                        <i class="fas fa-chart-simple"></i>
+                        <h3>Objectif 1</h3>
+                        <p>Améliorer de 25% l’exécution des projets d’investissement public d’ici 2026.</p>
+                    </div>
+                    <div class="objectif-item">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Objectif 2</h3>
+                        <p>Accroître de 40% le volume des financements externes mobilisés.</p>
+                    </div>
+                    <div class="objectif-item">
+                        <i class="fas fa-digital-tiling"></i>
+                        <h3>Objectif 3</h3>
+                        <p>Numériser 80% des processus de planification et de suivi-évaluation.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION DONNÉES STATISTIQUES (avec tableau) -->
+            <section id="statistiques" class="card">
+                <h2><i class="fas fa-table"></i> Indicateurs clés</h2>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr><th>Indicateur</th><th>2022</th><th>2023</th><th>Évolution</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Taux d’exécution des projets (%)</td><td>68%</td><td>74%</td><td class="positif">+6%</td></tr>
+                            <tr><td>Coopération externe (millions USD)</td><td>210</td><td>245</td><td class="positif">+16.7%</td></tr>
+                            <tr><td>Projets numériques réalisés</td><td>12</td><td>19</td><td class="positif">+58%</td></tr>
+                            <tr><td>Indice de satisfaction citoyenne</td><td>6.2/10</td><td>7.1/10</td><td class="positif">+0.9</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- SECTION GRAPHIQUES (Chart.js) -->
+            <section id="graphiques" class="card">
+                <h2><i class="fas fa-chart-line"></i> Visualisation des données</h2>
+                <div class="charts-container">
+                    <div class="chart-box">
+                        <canvas id="evolutionProjets" width="400" height="300"></canvas>
+                        <p class="legend">Évolution du taux d’exécution (2020-2023)</p>
+                    </div>
+                    <div class="chart-box">
+                        <canvas id="repartitionCooperation" width="400" height="300"></canvas>
+                        <p class="legend">Répartition de la coopération par secteur (2023)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION RECOMMANDATIONS -->
+            <section id="recommandations" class="card">
+                <h2><i class="fas fa-lightbulb"></i> Recommandations</h2>
+                <ul class="recommandations-list">
+                    <li><i class="fas fa-check-circle"></i> Renforcer les capacités locales en gestion de projets numériques.</li>
+                    <li><i class="fas fa-check-circle"></i> Mettre en place un tableau de bord interactif pour le suivi des indicateurs.</li>
+                    <li><i class="fas fa-check-circle"></i> Accélérer les réformes pour l’harmonisation des procédures avec les bailleurs.</li>
+                    <li><i class="fas fa-check-circle"></i> Développer une plateforme unique de planification participative.</li>
+                </ul>
+            </section>
+
+            <!-- SECTION CONCLUSION -->
+            <section id="conclusion" class="card">
+                <h2><i class="fas fa-flag-checkered"></i> Conclusion</h2>
+                <p>Le MPCE réaffirme son engagement à piloter la transformation structurelle du pays à travers une planification rigoureuse et une coopération externe efficace. Les progrès enregistrés en 2023 confirment la pertinence des orientations stratégiques, mais des efforts supplémentaires sont nécessaires pour atteindre les cibles de développement durable. Le ministère invite l’ensemble des parties prenantes à contribuer activement à la prochaine phase de la feuille de route nationale.</p>
+                <p><strong>Année 2024 – Vers une planification intelligente et inclusive.</strong></p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Ministère de la Planification et de la Coopération Externe (MPCE) – Tous droits réservés.</p>
+            <p>Rapport institutionnel transformé en site web moderne | Données indicatives</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
